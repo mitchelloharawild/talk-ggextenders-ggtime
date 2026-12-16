@@ -19,7 +19,8 @@ citation:
   event-title: "ggextenders club"
   event-place: "Online"
   genre: "Discussion"
-slides-hub:
+hub:
+  repo: mitchelloharawild/slides
   slug: ggextenders-ggtime
 ---
 
